@@ -49,7 +49,7 @@
           "source_page": []
         },
         "transfer_type": "",
-        "buyer_portion": [],
+        "buyer_portion": "",
         "total_stamp_duty_paid": "",
         "notes": "",
         "source_page": []
@@ -83,7 +83,7 @@
             "source_page": []
           }
         ],
-        "buyer_portion": [],
+        "buyer_portion": "",
         "source_page": []
       }
     ],
@@ -98,7 +98,7 @@
     "share_certificates": [
       {
         "certificate_number": "",
-        "buyer": {
+        "member": {
           "name": "",
           "dob": "",
           "family_members": [],
@@ -118,7 +118,7 @@
     ],
     "club_memberships": [
       {
-        "member_name": {
+        "member": {
           "name": "",
           "dob": "",
           "family_members": [],
